@@ -5,3 +5,4 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 ## Latest guides
 
 - [Academy LMS Review (2026): Honest Take After Real Research](posts/academy-lms-lifetime-deal-review.md)
+- [Social Media Scheduling Software for Solo Creators: A Guide](posts/social-media-scheduling-software-for-solo-creators.md)
