@@ -3,3 +3,5 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 
 ## Latest guides
+
+- [Academy LMS Review (2026): Honest Take After Real Research](posts/academy-lms-lifetime-deal-review.md)
