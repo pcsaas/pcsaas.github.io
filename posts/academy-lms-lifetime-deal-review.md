@@ -10,4 +10,6 @@ Pricing is one of the clearest parts of the review. The AppSumo lifetime deal st
 
 The main trade-off is operational. Academy LMS suits WordPress users who are comfortable managing hosting, updates and plugin administration, and who want full control over their course site. If that responsibility is welcome, it offers a broad set of course, assessment, sales and learner-management tools for a one-time payment. If a hosted platform with support included would be preferable, the review points to Kajabi or Teachable as alternatives. The final advice is practical: confirm that the features you need are in the tier you can afford, and review the live offer and refund terms before buying.
 
+👉 Get it here: [Academy LMS Lifetime Deal](https://pcsaas.com/go/academy-lms)
+
 [Read the full guide on PCSaaS](https://pcsaas.com/academy-lms-lifetime-deal-review/)
