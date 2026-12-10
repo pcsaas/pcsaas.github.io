@@ -1,9 +1,10 @@
 # PCSaas – SaaS Reviews, Lifetime Deals & Software Guides
 
-PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
+PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on research and long-form analysis from [pcsaas.com](https://pcsaas.com/).
 
 ## Latest guides
 
+- [Keyword clustering tool for niche websites in 2027: A Practical Guide](posts/keyword-clustering-tool-for-niche-websites.md)
 -  [Surfshark VPN Review 2027: Is It Worth the Hype?](posts/surfshark-vpn-review.md)
 - [Best SEO Reporting Software for Freelance Consultants in 2027](posts/seo-reporting-software-for-freelance-consultants.md)
 - [Website Audit Tools for Small WordPress Sites: What to Use](posts/website-audit-tool-for-small-wordpress-sites.md)
