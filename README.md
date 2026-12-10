@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [Best SEO Reporting Software for Freelance Consultants in 2027](posts/seo-reporting-software-for-freelance-consultants.md)
 - [Website Audit Tools for Small WordPress Sites: What to Use](posts/website-audit-tool-for-small-wordpress-sites.md)
 - [Email Marketing Software With Website Tracking Explained](posts/email-marketing-software-with-website-tracking.md)
 - [Backlink Monitoring Tools for Small Websites: What to Use](posts/backlink-monitoring-tool-for-small-websites.md)
