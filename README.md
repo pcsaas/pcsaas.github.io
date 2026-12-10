@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [Website Audit Tools for Small WordPress Sites: What to Use](posts/website-audit-tool-for-small-wordpress-sites.md)
 - [Email Marketing Software With Website Tracking Explained](posts/email-marketing-software-with-website-tracking.md)
 - [Backlink Monitoring Tools for Small Websites: What to Use](posts/backlink-monitoring-tool-for-small-websites.md)
 - [Competitor Keyword Tracking Tools for Niche Blogs](posts/competitor-keyword-tracking-tool-for-niche-blogs.md)
