@@ -2,6 +2,8 @@
 
 Slashspace is a visual AI workspace that puts AI chats, notes, files and sources together on shared project canvases instead of one long chat thread. The lifetime deal starts at $69 for Tier 1, with syncing from $149. It suits visual thinkers and researchers who juggle several AI providers, but Tier 1 is limited to one device with no synced canvases. The PCSaaS review's short answer is that the canvas format, not a single chat, is what makes this tool different — and worth a closer look if your work lives across several AI conversations and source documents.
 
+👉 Get it here: [Slashspace Lifetime Deal](https://pcsaas.com/go/slashspace)
+
 ## Key Features
 
 - **Visual project canvases** — arrange multiple chat nodes, notes, files and sources side by side on one canvas, grouped by project instead of buried in one long conversation
