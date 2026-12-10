@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [Backlink Monitoring Tools for Small Websites: What to Use](posts/backlink-monitoring-tool-for-small-websites.md)
 - [Competitor Keyword Tracking Tools for Niche Blogs](posts/competitor-keyword-tracking-tool-for-niche-blogs.md)
 - [SEO Content Optimization Tool for WordPress: What to Know](posts/seo-content-optimization-tool-for-wordpress.md)
 - [Pipedrive vs HubSpot: Which CRM Should You Choose in 2027?](posts/pipedrive-vs-hubspot.md)
