@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [Prompt Architects Review (2027): Honest Take After Real Research](posts/prompt-architects-review.md)
 - [Track My Visibility Review (2027): Honest Take](posts/track-my-visibility-lifetime-deal.md)
 - [Rerun Review (2027): Honest Take After Real Research](posts/rerun-review.md)
 - [Slashspace Review (2027): Honest Take After Real Research](posts/slashspace-review.md)
