@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [SEO Content Optimization Tool for WordPress: What to Know](posts/seo-content-optimization-tool-for-wordpress.md)
 - [Pipedrive vs HubSpot: Which CRM Should You Choose in 2027?](posts/pipedrive-vs-hubspot.md)
 - [URnetwork Review (2027): Honest Take After Real Research](posts/urnetwork-lifetime-deal.md)
 - [Amical Review (2027): Honest Take After Real Research](posts/amical-review.md)
