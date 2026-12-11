@@ -3,6 +3,7 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
+- [CapCut Pricing 2027: CapCut Pro Price — $19.99/Month or $179.99/Year](posts/capcut-pro-pricing.md)
 -  [Affordable WordPress Uptime Monitoring: Top Services](posts/affordable-wordpress-uptime-monitoring-service.md)
 - [AI Meeting Notes Software for Small Teams in 2027](posts/ai-meeting-notes-software-for-small-teams.md)
  - [How HubSpot Social Media Marketing Can Transform Your Business Growth](posts/hubspot-social-media-marketing.md)
