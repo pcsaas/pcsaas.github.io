@@ -3,6 +3,7 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
+- [AI Content Repurposing Software for Bloggers: 2027 picks](posts/ai-content-repurposing-software-for-bloggers.md)
 - [Cloudways Hosting Review 2027: Unmatched Performance & Flexibility](posts/cloudways-hosting-review.md)
 - [Affordable AI Chatbot Software for Small Business in 2027](posts/affordable-ai-chatbot-software-for-small-business.md)
 - [AI Workflow Automation Tools for Solopreneurs in 2027](posts/ai-workflow-automation-tools-for-solopreneurs.md)
