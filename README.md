@@ -3,6 +3,7 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
+- [InVideo AI Video Generator: Transform Text into Amazing Videos](posts/invideo-ai-video-generator.md)
 - [Best WordPress Staging Plugins for Beginners: Safe Site](posts/wordpress-staging-plugin-for-beginners.md)
 - [Best WordPress Broken Link Checker Plugins to Fix 404s Fast](posts/wordpress-broken-link-checker-plugin.md)
 - [CapCut Pricing 2027: CapCut Pro Price — $19.99/Month or $179.99/Year](posts/capcut-pro-pricing.md)
