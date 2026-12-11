@@ -3,7 +3,8 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
-- [How HubSpot Social Media Marketing Can Transform Your Business Growth](posts/hubspot-social-media-marketing.md)
+- [AI Meeting Notes Software for Small Teams in 2027](posts/ai-meeting-notes-software-for-small-teams.md)
+ - [How HubSpot Social Media Marketing Can Transform Your Business Growth](posts/hubspot-social-media-marketing.md)
 - [Best AI Email Writing Tool for Freelancers in 2027](posts/ai-email-writing-tool-for-freelancers.md)
 - [AI Transcription Software for Online Meetings in 2027](posts/ai-transcription-software-for-online-meetings.md)
 -  [Klaviyo Automation: Boost Your Email Marketing Efficiency Today](posts/klaviyo-automation.md)
