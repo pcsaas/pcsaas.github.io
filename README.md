@@ -3,6 +3,7 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
+- [Best AI Email Writing Tool for Freelancers in 2027](posts/ai-email-writing-tool-for-freelancers.md)
 - [AI Transcription Software for Online Meetings in 2027](posts/ai-transcription-software-for-online-meetings.md)
 -  [Klaviyo Automation: Boost Your Email Marketing Efficiency Today](posts/klaviyo-automation.md)
 - [AI Document Summarizer for Business Teams: 2027 guide](posts/ai-document-summarizer-for-business-teams.md)
