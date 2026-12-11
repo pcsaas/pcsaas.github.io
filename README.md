@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [AI Workflow Automation Tools for Solopreneurs in 2027](posts/ai-workflow-automation-tools-for-solopreneurs.md)
 - [NordVPN: Secure, Fast & Private Browsing](posts/nordvpn.md)
 - [AI presentation software for small businesses in 2027: top picks](posts/ai-presentation-software-for-small-businesses.md)
 - [AI-powered Customer Support Software for Startups in 2027](posts/ai-powered-customer-support-software-for-startups.md)
