@@ -4,6 +4,7 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 ## Latest guides
 
+- [NordVPN: Secure, Fast & Private Browsing](posts/nordvpn.md)
 - [AI presentation software for small businesses in 2027: top picks](posts/ai-presentation-software-for-small-businesses.md)
 - [AI-powered Customer Support Software for Startups in 2027](posts/ai-powered-customer-support-software-for-startups.md)
 - [ExpressVPN Review: Premium Privacy and Performance Analysis (2027)](posts/expressvpn-review.md)
