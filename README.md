@@ -3,7 +3,8 @@
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
 
-- [WordPress Maintenance Tools Every Freelancer Should Use](posts/wordpress-maintenance-tools-for-freelancers.md)
+- [Lightweight WordPress Security Plugins for Small Sites](posts/lightweight-wordpress-security-plugin-for-small-websites.md)
+  - [WordPress Maintenance Tools Every Freelancer Should Use](posts/wordpress-maintenance-tools-for-freelancers.md)
 - [WordPress Image Optimization Plugins That Keep Full Quality](posts/wordpress-image-optimization-plugin-without-quality-loss.md)
 - [How to Manage Client Websites Easily with a WordPress Plugin](posts/wordpress-plugin-for-client-website-management.md)
 - [Easy Website Builders for Service Businesses: What to Look](posts/easy-website-builder-for-service-businesses.md)
