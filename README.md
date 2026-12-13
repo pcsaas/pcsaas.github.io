@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [AFFIRocket Review 2027: Three Amazon Businesses in One?](posts/affirocket-review.md)
 - [Antivirus With Ransomware Protection for Small Business: 2027 Guide](posts/antivirus-with-ransomware-protection-for-small-business.md)
 - [BulkPublish Review 2027: Is the $59 Lifetime Deal Worth It?](posts/bulkpublish-review.md)
 - [Lightweight antivirus for older Windows laptop: best picks for 2027](posts/lightweight-antivirus-for-older-windows-laptop.md)
