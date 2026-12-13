@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [BulkPublish Review 2027: Is the $59 Lifetime Deal Worth It?](posts/bulkpublish-review.md)
 - [Lightweight antivirus for older Windows laptop: best picks for 2027](posts/lightweight-antivirus-for-older-windows-laptop.md)
 - [Password Manager for Small Business Teams: 2027 picks](posts/password-manager-for-small-business-teams.md)
 - [Best Managed Cloud Hosting for Small Websites 2027](posts/best-managed-cloud-hosting-for-small-websites.md)
