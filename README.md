@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [Cloud Hosting With Hourly Billing for Developers in 2027](posts/cloud-hosting-with-hourly-billing-for-developers.md)
 - [Managed VPS Hosting With Free Migration: Best Picks for 2027](posts/managed-vps-hosting-with-free-migration.md)
 - [Best Hosting for High Traffic WordPress Blog in 2027](posts/best-hosting-for-high-traffic-wordpress-blog.md)
 - [Cloud Hosting for Small SaaS Applications in 2027](posts/cloud-hosting-for-small-saas-applications.md)
