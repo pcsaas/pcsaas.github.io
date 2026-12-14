@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [Endpoint security software for small offices: 2027](posts/endpoint-security-software-for-small-offices.md)
 - [Best VPN for multiple devices in a small household 2027](posts/best-vpn-for-multiple-devices-in-a-small-household.md)
 - [What is the best VPN for a whole house in 2027](posts/what-is-the-best-vpn-for-a-whole-house.md)
 - [Easy to Use VPN for Small Business: 2027 Picks](posts/easy-to-use-vpn-for-small-business.md)
@@ -75,3 +76,4 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 -
 - 
 - 
+- [Endpoint security software for small offices: 
