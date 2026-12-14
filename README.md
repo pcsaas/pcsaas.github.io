@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [What is the best VPN for a whole house in 2027](posts/what-is-the-best-vpn-for-a-whole-house.md)
 - [Easy to Use VPN for Small Business: 2027 Picks](posts/easy-to-use-vpn-for-small-business.md)
 - [Best VPN for public wifi on laptop 2027](posts/vpn-for-public-wifi-on-laptop.md)
 - [VPN with split tunneling for Windows: Best Picks 2027](posts/vpn-with-split-tunneling-for-windows.md)
