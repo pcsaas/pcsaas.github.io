@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [FacelessFlow AI Review 2027: One Idea, Finished Video?](posts/facelessflow-ai-review.md)
 - [Series Channel AI Review 2027: One Idea, Whole Series?](posts/series-channel-ai-review.md)
 - [Hotspot Shield VPN Review 2027: Features and Trade-Offs](posts/hotspot-shield-vpn-review.md)
 - [Affordable Internet Security for Multiple Devices in 2027](posts/affordable-internet-security-for-multiple-devices.md)
