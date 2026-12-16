@@ -2,6 +2,7 @@
 
 PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and software guides, drawing on hands-on testing of more than 500 tools to help readers choose software with confidence. Visit [PCSaas](https://pcsaas.com) for the latest reviews and guides.
 ## Latest guides
+- [ChatRank AI Review 2027: Will AI Recommend You?](posts/chatrank-ai-review.md)
 - [Christmas Suite 2026 Review 2027: 10 AI Apps for $14?](posts/christmas-suite-2026-review.md)
 - [FacelessFlow AI Review 2027: One Idea, Finished Video?](posts/facelessflow-ai-review.md)
 - [Series Channel AI Review 2027: One Idea, Whole Series?](posts/series-channel-ai-review.md)
