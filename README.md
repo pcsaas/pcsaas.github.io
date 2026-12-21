@@ -84,4 +84,5 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 - 
 - 
 - [Endpoint security software for small offices: 
-- [SaaS Pricing Models Explained: A Buyer's 
+- [SaaS Pricing Models Explained: A Buyer's Guide for 2027](posts/saas-pricing-models.md)
+- [MailValid Review 2027: Lifetime Email Verification for $42?](posts/mailvalid-review.md)
