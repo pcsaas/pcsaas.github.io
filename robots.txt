@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pcsaas.github.io/sitemap.xml
