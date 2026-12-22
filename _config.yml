@@ -1,0 +1,14 @@
+title: PCSaaS
+description: SaaS reviews, lifetime deals and software guides with real pricing math.
+url: "https://pcsaas.github.io"
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+markdown: kramdown
+permalink: pretty
+defaults:
+  - scope:
+      path: "posts"
+    values:
+      layout: page
