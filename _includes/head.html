@@ -1,0 +1,16 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign raw_desc = page.description | default: page.excerpt | default: site.description -%}
+  {%- assign meta_desc = raw_desc | strip_html | strip_newlines | replace: "  ", " " | truncate: 155 -%}
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} – {{ site.description }}{% endif %}</title>
+  <meta name="description" content="{{ meta_desc | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ meta_desc | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  {%- feed_meta -%}
+</head>
