@@ -2,7 +2,8 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- assign raw_desc = page.description | default: page.excerpt | default: site.description -%}
+  {%- assign raw_desc = page.content -%}
+  {%- if page.description and page.description != site.description -%}{%- assign raw_desc = page.description -%}{%- endif -%}
   {%- assign meta_desc = raw_desc | strip_html | strip_newlines | replace: "  ", " " | truncate: 155 -%}
   <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} – {{ site.description }}{% endif %}</title>
   <meta name="description" content="{{ meta_desc | escape }}">
