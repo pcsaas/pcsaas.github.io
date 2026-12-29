@@ -93,4 +93,5 @@ PCSaas publishes honest SaaS reviews, AppSumo lifetime deal coverage and softwar
 
 - [SaaS Contract Negotiation in 2027: Clauses That Cost You](posts/saas-contract-negotiation.md)
 - [GoHighLevel Pricing 2027: Plans, 
-- [GoHighLevel Review 2027: Is It Worth $97 
+- [GoHighLevel Review 2027: Is It Worth $97 a Month?](posts/gohighlevel-review.md)
+- 
